@@ -26,14 +26,13 @@
 | Project | ★ | Contributions |
 | --- | --: | --- |
 | **[Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code)** | 3.2k | 37 merged · 5 reported |
-| **[BaekjoonHub/BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)** | 992 | 1 merged |
+| **[BaekjoonHub/BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)** | 994 | 1 merged |
 | **[fastify/fastify-multipart](https://github.com/fastify/fastify-multipart)** | 539 | 1 merged |
 | **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 19 | 1 merged |
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 270k | 5 open |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 172k | 1 open |
-| **[block/buzz](https://github.com/block/buzz)** | 38k | 1 open |
-| **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 586 | 1 open |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 271k | 5 open |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 175k | 1 open |
+| **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 586 | 2 open |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | 158 | 1 open |
 | **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | 159k | 1 reported |
 | **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** | 110k | 2 reported |
@@ -100,8 +99,8 @@
 |  | [#100355](https://github.com/NousResearch/hermes-agent/pull/100355) Make the auxiliary-window threshold clamp reversible |
 |  | [#72040](https://github.com/NousResearch/hermes-agent/pull/72040) Distinguish compression lookup failures |
 | **[stablyai/orca](https://github.com/stablyai/orca)** | [#13952](https://github.com/stablyai/orca/pull/13952) Register the `gjc` CLI as a supported TUI agent |
-| **[block/buzz](https://github.com/block/buzz)** | [#7029](https://github.com/block/buzz/pull/7029) Trust OS root certificates for wss connections |
-| **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | [#509](https://github.com/chattymin/PokeTokenBar/pull/509) Add GJC (gajae-code) usage provider |
+| **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | [#511](https://github.com/chattymin/PokeTokenBar/pull/511) Split session usage across the days it was active |
+|  | [#509](https://github.com/chattymin/PokeTokenBar/pull/509) Add GJC (gajae-code) usage provider |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | [#63](https://github.com/abereghici/remix-themes/pull/63) Add prerender support with a client-side cookie ([#62](https://github.com/abereghici/remix-themes/issues/62)) |
 
 **Reported**
