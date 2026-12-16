@@ -31,7 +31,7 @@
 | **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 20 | 1 merged |
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
 | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 273k | 5 open |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 186k | 1 open |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 188k | 1 open |
 | **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 586 | 2 open |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | 158 | 1 open |
 | **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | 159k | 1 reported |
