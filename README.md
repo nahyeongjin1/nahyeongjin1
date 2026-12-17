@@ -26,12 +26,12 @@
 | Project | ★ | Contributions |
 | --- | --: | --- |
 | **[Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code)** | 3.2k | 37 merged · 5 reported |
-| **[BaekjoonHub/BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)** | 994 | 1 merged |
+| **[BaekjoonHub/BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)** | 995 | 1 merged |
 | **[fastify/fastify-multipart](https://github.com/fastify/fastify-multipart)** | 540 | 1 merged |
 | **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 20 | 1 merged |
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 273k | 5 open |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 188k | 1 open |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 274k | 3 open |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 190k | 1 open |
 | **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 586 | 2 open |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | 158 | 1 open |
 | **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | 159k | 1 reported |
@@ -40,7 +40,7 @@
 | **[netlify/remix-compute](https://github.com/netlify/remix-compute)** | 37 | 1 reported |
 
 <details>
-  <summary>All 60 contributions</summary>
+  <summary>All 58 contributions</summary>
   <div markdown="1">
 
 **Merged**
@@ -93,11 +93,9 @@
 
 | Project | Contribution |
 | --- | --- |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | [#127279](https://github.com/NousResearch/hermes-agent/pull/127279) Use OS trust for source update checks outside hermes_cli.main |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | [#171503](https://github.com/NousResearch/hermes-agent/pull/171503) Opt-in session/list for TUI, CLI and Desktop chats |
+|  | [#127279](https://github.com/NousResearch/hermes-agent/pull/127279) Use OS trust for source update checks outside hermes_cli.main |
 |  | [#125361](https://github.com/NousResearch/hermes-agent/pull/125361) Report release channel TLS certificate failures |
-|  | [#103520](https://github.com/NousResearch/hermes-agent/pull/103520) Route session handoff through native RPCs |
-|  | [#100355](https://github.com/NousResearch/hermes-agent/pull/100355) Make the auxiliary-window threshold clamp reversible |
-|  | [#72040](https://github.com/NousResearch/hermes-agent/pull/72040) Distinguish compression lookup failures |
 | **[stablyai/orca](https://github.com/stablyai/orca)** | [#13952](https://github.com/stablyai/orca/pull/13952) Register the `gjc` CLI as a supported TUI agent |
 | **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | [#511](https://github.com/chattymin/PokeTokenBar/pull/511) Split session usage across the days it was active |
 |  | [#509](https://github.com/chattymin/PokeTokenBar/pull/509) Add GJC (gajae-code) usage provider |
