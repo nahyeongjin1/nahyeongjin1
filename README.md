@@ -30,9 +30,9 @@
 | **[fastify/fastify-multipart](https://github.com/fastify/fastify-multipart)** | 539 | 1 merged |
 | **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 20 | 1 merged |
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 275k | 3 open |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 203k | 1 open |
-| **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 588 | 2 open |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 276k | 3 open |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 206k | 1 open |
+| **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 589 | 2 open |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | 158 | 1 open |
 | **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | 160k | 1 reported |
 | **[google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)** | 110k | 2 reported |
