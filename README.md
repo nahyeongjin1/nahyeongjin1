@@ -28,10 +28,10 @@
 | **[Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code)** | 3.2k | 37 merged · 5 reported |
 | **[BaekjoonHub/BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)** | 997 | 1 merged |
 | **[fastify/fastify-multipart](https://github.com/fastify/fastify-multipart)** | 539 | 1 merged |
-| **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 20 | 1 merged |
+| **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 21 | 1 merged |
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
 | **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 276k | 3 open |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 209k | 1 open |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 211k | 1 open |
 | **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 589 | 2 open |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | 158 | 1 open |
 | **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | 160k | 1 reported |
