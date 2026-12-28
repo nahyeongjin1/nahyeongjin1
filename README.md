@@ -30,8 +30,8 @@
 | **[fastify/fastify-multipart](https://github.com/fastify/fastify-multipart)** | 540 | 1 merged |
 | **[atlassian-labs/mermaid-diagrams-viewer](https://github.com/atlassian-labs/mermaid-diagrams-viewer)** | 22 | 1 merged |
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
-| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 276k | 3 open |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 216k | 1 open |
+| **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** | 277k | 3 open |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 218k | 1 open |
 | **[chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar)** | 591 | 2 open |
 | **[abereghici/remix-themes](https://github.com/abereghici/remix-themes)** | 158 | 1 open |
 | **[anthropics/claude-code](https://github.com/anthropics/claude-code)** | 161k | 1 reported |
