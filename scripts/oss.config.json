@@ -15,15 +15,12 @@
     "JiraCarabiner/Carabiner"
   ],
 
-  "_comment_items": "Individual items to drop: own tracking issues, and issues folded into their PR row below.",
-  "exclude_items": [
-    "Yeachan-Heo/gajae-code#4195",
-    "fastify/fastify-multipart#605",
-    "abereghici/remix-themes#62"
-  ],
+  "_comment_items": "Individual merged PRs to drop, as owner/repo#number.",
+  "exclude_items": [],
 
   "_comment_descriptions": "Curated copy, keyed by owner/repo#number. Markdown is allowed. Anything missing falls back to a cleaned-up title and is reported as needing copy.",
   "descriptions": {
+    "Yeachan-Heo/gajae-code#6017": "Expose structured provider error diagnostics through the public SDK",
     "Yeachan-Heo/gajae-code#4328": "Select the launch worktree bucket with a `GJC_WORKTREE_DIR` path template",
     "Yeachan-Heo/gajae-code#4248": "Expose bounded current tool activity in coordinator session status",
     "Yeachan-Heo/gajae-code#3821": "Resolve the npm registry from npm config for mirrored networks",
@@ -39,12 +36,6 @@
     "NousResearch/hermes-agent#72034": "Preserve the managed SQLite runtime during install",
     "stablyai/orca#13952": "Register the `gjc` CLI as a supported TUI agent",
     "fastify/fastify-multipart#606": "Fix the `ajvFilePlugin` type to satisfy `ajv.plugins` ([#605](https://github.com/fastify/fastify-multipart/issues/605))",
-    "abereghici/remix-themes#63": "Add prerender support with a client-side cookie ([#62](https://github.com/abereghici/remix-themes/issues/62))",
-
-    "netlify/remix-compute#606": "`rollupOptions.input` overwrite breaks React Router v7 prerender — fixed in [#620](https://github.com/netlify/remix-compute/pull/620)",
-    "google-gemini/gemini-cli#5923": "`FunctionDeclaration` nesting depth 400 error with Notion MCP",
-    "google-gemini/gemini-cli#6115": "Enter does not confirm the overwrite-checkpoint prompt",
-    "manaflow-ai/cmux#4576": "Drag-select pins the main thread at 100% CPU",
-    "anthropics/claude-code#12862": "Clearer error when `origin/HEAD` is unset for `/security-review`"
+    "abereghici/remix-themes#63": "Add prerender support with a client-side cookie ([#62](https://github.com/abereghici/remix-themes/issues/62))"
   }
 }
