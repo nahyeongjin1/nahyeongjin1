@@ -26,7 +26,7 @@
 
 | Project | ★ | Contributions |
 | --- | --: | --- |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | 229k | 2 merged |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | 230k | 3 merged |
 | **[Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code)** | 3.2k | 37 merged |
 | **[BaekjoonHub/BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub)** | 1.0k | 1 merged |
 | **[fastify/fastify-multipart](https://github.com/fastify/fastify-multipart)** | 540 | 1 merged |
@@ -34,12 +34,13 @@
 | **[Turtle-Hwan/LinKU](https://github.com/Turtle-Hwan/LinKU)** | 17 | 1 merged |
 
 <details>
-  <summary>All 43 merged contributions</summary>
+  <summary>All 44 merged contributions</summary>
   <div markdown="1">
 
 | Project | Contribution |
 | --- | --- |
-| **[stablyai/orca](https://github.com/stablyai/orca)** | [#97525](https://github.com/stablyai/orca/pull/97525) Keep quiet running subagents from showing as unavailable |
+| **[stablyai/orca](https://github.com/stablyai/orca)** | [#100785](https://github.com/stablyai/orca/pull/100785) Keep one row per subagent when its ID is saved late |
+|  | [#97525](https://github.com/stablyai/orca/pull/97525) Keep quiet running subagents from showing as unavailable |
 |  | [#97431](https://github.com/stablyai/orca/pull/97431) Keep non-English folder workspace titles |
 | **[Yeachan-Heo/gajae-code](https://github.com/Yeachan-Heo/gajae-code)** | [#6709](https://github.com/Yeachan-Heo/gajae-code/pull/6709) Admit non-create lifecycle requests past unrelated final legacy rows |
 |  | [#6312](https://github.com/Yeachan-Heo/gajae-code/pull/6312) Retire a running Slack/Discord chat daemon once its notifications are disabled |
